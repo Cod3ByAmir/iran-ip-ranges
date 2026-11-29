@@ -1,7 +1,7 @@
 {
-  "build_time": "2026-11-28T12:32:18+00:00",
-  "tag": "v2026.11.28",
-  "changed": false,
+  "build_time": "2026-11-29T12:44:11+00:00",
+  "tag": "v2026.11.29",
+  "changed": true,
   "sources": {
     "ripestat-country": {
       "tier": "A",
@@ -112,7 +112,7 @@
       "fresh": true,
       "url": "https://raw.githubusercontent.com/farshidmousavii/iran-ip-ranges/main/dist/raw/ipv4.txt",
       "error": "",
-      "prefixes": 1817,
+      "prefixes": 1819,
       "dropped_by_normalize": 0
     },
     "ripestat-announced": {
@@ -120,22 +120,22 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 862 ASNs",
       "error": "",
-      "prefixes": 9406,
+      "prefixes": 9404,
       "dropped_by_normalize": 0
     }
   },
   "tier_d": {
-    "accepted_prefixes": 2110,
+    "accepted_prefixes": 2112,
     "rejected_records": 320
   },
   "output": {
     "ipv4": {
-      "prefixes": 2001,
-      "addresses": 11151479
+      "prefixes": 2002,
+      "addresses": 11151735
     },
     "ipv6": {
-      "prefixes": 780,
-      "addresses": 333049940852362336874435067248640
+      "prefixes": 781,
+      "addresses": 333049942061288156489064241954816
     }
   }
 }

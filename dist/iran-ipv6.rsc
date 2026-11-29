@@ -48,6 +48,7 @@ add address=2001:7f8:a8::/48 list=IRAN
 add address=2001:14e8::/32 list=IRAN
 add address=2001:1500::/32 list=IRAN
 add address=2001:16c0:a::/48 list=IRAN
+add address=2001:16c0:5000::/48 list=IRAN
 add address=2001:3040::/29 list=IRAN
 add address=2001:30c0::/29 list=IRAN
 add address=2001:3786:5006:500::/56 list=IRAN
