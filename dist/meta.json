@@ -1,7 +1,7 @@
 {
-  "build_time": "2026-11-30T14:41:25+00:00",
-  "tag": "v2026.11.30",
-  "changed": false,
+  "build_time": "2026-12-01T22:03:11+00:00",
+  "tag": "v2026.12.01",
+  "changed": true,
   "sources": {
     "ripestat-country": {
       "tier": "A",
@@ -64,15 +64,15 @@
       "fresh": true,
       "url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/ip2location_country/ip2location_country_ir.netset",
       "error": "",
-      "prefixes": 1910,
+      "prefixes": 1905,
       "dropped_by_normalize": 0
     },
     "dbip-country-lite": {
       "tier": "B",
       "fresh": true,
-      "url": "https://download.db-ip.com/free/dbip-country-lite-2026-11.csv.gz",
+      "url": "https://download.db-ip.com/free/dbip-country-lite-2026-12.csv.gz",
       "error": "",
-      "prefixes": 3076,
+      "prefixes": 3127,
       "dropped_by_normalize": 0
     },
     "loyalsoldier-geoip": {
@@ -112,7 +112,7 @@
       "fresh": true,
       "url": "https://raw.githubusercontent.com/farshidmousavii/iran-ip-ranges/main/dist/raw/ipv4.txt",
       "error": "",
-      "prefixes": 1817,
+      "prefixes": 1813,
       "dropped_by_normalize": 0
     },
     "ripestat-announced": {
@@ -120,22 +120,22 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 862 ASNs",
       "error": "",
-      "prefixes": 9397,
+      "prefixes": 9401,
       "dropped_by_normalize": 0
     }
   },
   "tier_d": {
-    "accepted_prefixes": 2110,
-    "rejected_records": 320
+    "accepted_prefixes": 2107,
+    "rejected_records": 319
   },
   "output": {
     "ipv4": {
-      "prefixes": 2002,
-      "addresses": 11151735
+      "prefixes": 2006,
+      "addresses": 11084506
     },
     "ipv6": {
-      "prefixes": 781,
-      "addresses": 333049942061288156489064241954816
+      "prefixes": 790,
+      "addresses": 333050796771842624031890759221248
     }
   }
 }
