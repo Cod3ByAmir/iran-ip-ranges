@@ -236,7 +236,7 @@ add address=46.249.120.0/21 list=IRAN
 add address=46.251.224.0/24 list=IRAN
 add address=46.251.226.0/24 list=IRAN
 add address=46.251.237.0/24 list=IRAN
-add address=46.253.141.64/26 list=IRAN
+add address=46.253.141.0/24 list=IRAN
 add address=46.255.216.0/21 list=IRAN
 add address=61.14.229.0/24 list=IRAN
 add address=62.3.14.0/24 list=IRAN

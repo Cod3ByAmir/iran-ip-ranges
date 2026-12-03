@@ -689,6 +689,8 @@ add address=2a13:83c0::/29 list=IRAN
 add address=2a13:8540::/29 list=IRAN
 add address=2a13:8600::/29 list=IRAN
 add address=2a13:94c0::/29 list=IRAN
+add address=2a13:9500:1e4:331::/64 list=IRAN
+add address=2a13:9500:1e4:675::/64 list=IRAN
 add address=2a13:9540::/29 list=IRAN
 add address=2a13:9600::/29 list=IRAN
 add address=2a13:9a00::/29 list=IRAN
