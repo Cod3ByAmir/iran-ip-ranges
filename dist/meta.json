@@ -1,6 +1,6 @@
 {
-  "build_time": "2026-12-03T03:16:16+00:00",
-  "tag": "v2026.12.03",
+  "build_time": "2026-12-04T04:53:22+00:00",
+  "tag": "v2026.12.04",
   "changed": true,
   "sources": {
     "ripestat-country": {
@@ -120,7 +120,7 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 862 ASNs",
       "error": "",
-      "prefixes": 9380,
+      "prefixes": 9403,
       "dropped_by_normalize": 0
     }
   },
@@ -130,8 +130,8 @@
   },
   "output": {
     "ipv4": {
-      "prefixes": 2006,
-      "addresses": 11084698
+      "prefixes": 2007,
+      "addresses": 11084954
     },
     "ipv6": {
       "prefixes": 792,

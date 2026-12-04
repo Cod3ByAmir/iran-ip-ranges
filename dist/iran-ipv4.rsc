@@ -50,6 +50,7 @@ add address=5.232.0.0/13 list=IRAN
 add address=5.250.0.0/17 list=IRAN
 add address=5.252.216.0/22 list=IRAN
 add address=5.253.24.0/22 list=IRAN
+add address=5.253.65.0/24 list=IRAN
 add address=5.253.96.0/22 list=IRAN
 add address=5.253.225.0/24 list=IRAN
 add address=14.102.14.0/24 list=IRAN
