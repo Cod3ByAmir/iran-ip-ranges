@@ -1,6 +1,6 @@
-# Iran IP ranges v2026.12.05
+# Iran IP ranges v2026.12.06
 
-Built 2026-12-05T12:46:59+00:00.
+Built 2026-12-06T12:43:33+00:00.
 
 | Family | Prefixes | Addresses |
 |---|---|---|
@@ -23,6 +23,6 @@ Built 2026-12-05T12:46:59+00:00.
 | ramtiiin | D | yes | 1387 |
 | arvancloud | D | yes | 14 |
 | farshidmousavii | D | yes | 1816 |
-| ripestat-announced | C | yes | 9408 |
+| ripestat-announced | C | yes | 9413 |
 
 Tier D cleaning: 2110 prefixes accepted, 319 rejection records (see rejected-ipv4.txt / rejected-ipv6.txt).
