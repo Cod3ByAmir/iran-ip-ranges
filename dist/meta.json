@@ -1,7 +1,7 @@
 {
-  "build_time": "2026-12-06T12:43:33+00:00",
-  "tag": "v2026.12.06",
-  "changed": false,
+  "build_time": "2026-12-07T14:23:50+00:00",
+  "tag": "v2026.12.07",
+  "changed": true,
   "sources": {
     "ripestat-country": {
       "tier": "A",
@@ -120,7 +120,7 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 861 ASNs",
       "error": "",
-      "prefixes": 9413,
+      "prefixes": 9457,
       "dropped_by_normalize": 0
     }
   },
@@ -131,7 +131,7 @@
   "output": {
     "ipv4": {
       "prefixes": 2007,
-      "addresses": 11084954
+      "addresses": 11084698
     },
     "ipv6": {
       "prefixes": 792,
