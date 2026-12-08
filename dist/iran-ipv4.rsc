@@ -535,8 +535,7 @@ add address=89.45.112.0/21 list=IRAN
 add address=89.45.126.0/23 list=IRAN
 add address=89.45.152.0/21 list=IRAN
 add address=89.45.230.0/23 list=IRAN
-add address=89.46.28.0/23 list=IRAN
-add address=89.46.30.0/24 list=IRAN
+add address=89.46.28.0/22 list=IRAN
 add address=89.46.44.0/23 list=IRAN
 add address=89.46.60.0/23 list=IRAN
 add address=89.46.94.0/23 list=IRAN
