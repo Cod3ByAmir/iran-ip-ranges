@@ -1,6 +1,6 @@
-# Iran IP ranges v2026.12.09
+# Iran IP ranges v2026.12.10
 
-Built 2026-12-09T17:29:04+00:00.
+Built 2026-12-10T19:09:28+00:00.
 
 | Family | Prefixes | Addresses |
 |---|---|---|
@@ -18,11 +18,11 @@ Built 2026-12-09T17:29:04+00:00.
 | firehol-geolite2 | B | yes | 1874 |
 | firehol-ip2location | B | yes | 1905 |
 | dbip-country-lite | B | yes | 3127 |
-| loyalsoldier-geoip | B | yes | 2764 |
+| loyalsoldier-geoip | B | yes | 2708 |
 | arastu | D | yes | 1525 |
 | ramtiiin | D | yes | 1387 |
 | arvancloud | D | yes | 14 |
 | farshidmousavii | D | yes | 1815 |
-| ripestat-announced | C | yes | 9484 |
+| ripestat-announced | C | yes | 9497 |
 
 Tier D cleaning: 2109 prefixes accepted, 319 rejection records (see rejected-ipv4.txt / rejected-ipv6.txt).

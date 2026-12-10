@@ -1,6 +1,6 @@
 {
-  "build_time": "2026-12-09T17:29:04+00:00",
-  "tag": "v2026.12.09",
+  "build_time": "2026-12-10T19:09:28+00:00",
+  "tag": "v2026.12.10",
   "changed": false,
   "sources": {
     "ripestat-country": {
@@ -80,7 +80,7 @@
       "fresh": true,
       "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/text/ir.txt",
       "error": "",
-      "prefixes": 2764,
+      "prefixes": 2708,
       "dropped_by_normalize": 0
     },
     "arastu": {
@@ -120,7 +120,7 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 861 ASNs",
       "error": "",
-      "prefixes": 9484,
+      "prefixes": 9497,
       "dropped_by_normalize": 0
     }
   },
