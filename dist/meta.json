@@ -1,14 +1,14 @@
 {
-  "build_time": "2026-12-10T19:09:28+00:00",
-  "tag": "v2026.12.10",
-  "changed": false,
+  "build_time": "2026-12-11T20:16:56+00:00",
+  "tag": "v2026.12.11",
+  "changed": true,
   "sources": {
     "ripestat-country": {
       "tier": "A",
       "fresh": true,
       "url": "https://stat.ripe.net/data/country-resource-list/data.json?resource=IR&v4_format=prefix&sourceapp=iran-ip-ranges-github",
       "error": "",
-      "prefixes": 2554,
+      "prefixes": 2555,
       "dropped_by_normalize": 0
     },
     "ipverse-rir-ipv4": {
@@ -24,7 +24,7 @@
       "fresh": true,
       "url": "https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ir/ipv6-aggregated.txt",
       "error": "",
-      "prefixes": 577,
+      "prefixes": 578,
       "dropped_by_normalize": 0
     },
     "ipdeny-ipv4": {
@@ -118,9 +118,9 @@
     "ripestat-announced": {
       "tier": "C",
       "fresh": true,
-      "url": "RIPEstat announced-prefixes for 861 ASNs",
+      "url": "RIPEstat announced-prefixes for 862 ASNs",
       "error": "",
-      "prefixes": 9497,
+      "prefixes": 9501,
       "dropped_by_normalize": 0
     }
   },
@@ -131,11 +131,11 @@
   "output": {
     "ipv4": {
       "prefixes": 2006,
-      "addresses": 11084954
+      "addresses": 11084698
     },
     "ipv6": {
-      "prefixes": 792,
-      "addresses": 333050796771879517520038178324480
+      "prefixes": 790,
+      "addresses": 333684506015114949216385758134272
     }
   }
 }

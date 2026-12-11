@@ -735,6 +735,7 @@ add address=2a14:1d40::/29 list=IRAN
 add address=2a14:1dc0::/29 list=IRAN
 add address=2a14:2200::/29 list=IRAN
 add address=2a14:2340::/29 list=IRAN
+add address=2a14:2380::/29 list=IRAN
 add address=2a14:23c0::/29 list=IRAN
 add address=2a14:2740::/29 list=IRAN
 add address=2a14:2880::/29 list=IRAN
@@ -776,9 +777,6 @@ add address=2a14:b600::/29 list=IRAN
 add address=2a14:b900::/29 list=IRAN
 add address=2a14:ba00::/29 list=IRAN
 add address=2a14:c000::/29 list=IRAN
-add address=2a14:c380:250::/44 list=IRAN
-add address=2a14:c380:2b0::/44 list=IRAN
-add address=2a14:c380:2c0::/42 list=IRAN
 add address=2a14:c480::/29 list=IRAN
 add address=2a14:da00::/29 list=IRAN
 add address=2a14:e300::/29 list=IRAN
