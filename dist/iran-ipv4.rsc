@@ -2004,4 +2004,5 @@ add address=217.171.148.0/22 list=IRAN
 add address=217.172.96.0/19 list=IRAN
 add address=217.174.16.0/20 list=IRAN
 add address=217.198.190.0/24 list=IRAN
+add address=217.217.66.0/24 list=IRAN
 add address=217.218.0.0/15 list=IRAN
