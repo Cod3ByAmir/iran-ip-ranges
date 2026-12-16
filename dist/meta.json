@@ -1,7 +1,7 @@
 {
-  "build_time": "2026-12-15T23:56:07+00:00",
-  "tag": "v2026.12.15",
-  "changed": false,
+  "build_time": "2026-12-16T14:58:52+00:00",
+  "tag": "v2026.12.16",
+  "changed": true,
   "sources": {
     "ripestat-country": {
       "tier": "A",
@@ -16,7 +16,7 @@
       "fresh": true,
       "url": "https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ir/ipv4-aggregated.txt",
       "error": "",
-      "prefixes": 1750,
+      "prefixes": 1751,
       "dropped_by_normalize": 0
     },
     "ipverse-rir-ipv6": {
@@ -48,7 +48,7 @@
       "fresh": true,
       "url": "https://www.iwik.org/ipcountry/IR.cidr",
       "error": "",
-      "prefixes": 2029,
+      "prefixes": 2031,
       "dropped_by_normalize": 0
     },
     "firehol-geolite2": {
@@ -64,7 +64,7 @@
       "fresh": true,
       "url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/ip2location_country/ip2location_country_ir.netset",
       "error": "",
-      "prefixes": 1905,
+      "prefixes": 1908,
       "dropped_by_normalize": 0
     },
     "dbip-country-lite": {
@@ -120,7 +120,7 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 862 ASNs",
       "error": "",
-      "prefixes": 9553,
+      "prefixes": 9558,
       "dropped_by_normalize": 0
     }
   },
@@ -131,7 +131,7 @@
   "output": {
     "ipv4": {
       "prefixes": 2007,
-      "addresses": 11084954
+      "addresses": 11085274
     },
     "ipv6": {
       "prefixes": 790,

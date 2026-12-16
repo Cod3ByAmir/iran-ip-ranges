@@ -237,7 +237,7 @@ add address=46.249.120.0/21 list=IRAN
 add address=46.251.224.0/24 list=IRAN
 add address=46.251.226.0/24 list=IRAN
 add address=46.251.237.0/24 list=IRAN
-add address=46.253.141.0/24 list=IRAN
+add address=46.253.141.64/26 list=IRAN
 add address=46.255.216.0/21 list=IRAN
 add address=61.14.229.0/24 list=IRAN
 add address=62.3.14.0/24 list=IRAN
@@ -582,6 +582,7 @@ add address=91.106.64.0/19 list=IRAN
 add address=91.107.0.0/24 list=IRAN
 add address=91.108.128.0/19 list=IRAN
 add address=91.109.104.0/21 list=IRAN
+add address=91.132.164.0/24 list=IRAN
 add address=91.133.128.0/17 list=IRAN
 add address=91.147.64.0/20 list=IRAN
 add address=91.184.64.0/19 list=IRAN
@@ -775,8 +776,7 @@ add address=94.183.150.0/24 list=IRAN
 add address=94.183.152.0/22 list=IRAN
 add address=94.183.156.0/23 list=IRAN
 add address=94.183.158.0/24 list=IRAN
-add address=94.183.160.0/24 list=IRAN
-add address=94.183.162.0/23 list=IRAN
+add address=94.183.160.0/22 list=IRAN
 add address=94.183.165.0/24 list=IRAN
 add address=94.183.166.0/24 list=IRAN
 add address=94.183.171.0/24 list=IRAN
@@ -1576,7 +1576,6 @@ add address=185.246.4.0/22 list=IRAN
 add address=185.248.32.0/24 list=IRAN
 add address=185.249.9.0/24 list=IRAN
 add address=185.249.10.0/24 list=IRAN
-add address=185.250.249.0/24 list=IRAN
 add address=185.251.76.0/22 list=IRAN
 add address=185.252.28.0/22 list=IRAN
 add address=185.252.84.0/23 list=IRAN
@@ -1828,6 +1827,7 @@ add address=194.145.119.0/24 list=IRAN
 add address=194.146.68.0/23 list=IRAN
 add address=194.146.148.0/22 list=IRAN
 add address=194.146.236.0/22 list=IRAN
+add address=194.147.42.0/24 list=IRAN
 add address=194.147.140.0/24 list=IRAN
 add address=194.147.142.0/24 list=IRAN
 add address=194.147.150.0/24 list=IRAN
