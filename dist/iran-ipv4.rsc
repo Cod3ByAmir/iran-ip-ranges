@@ -147,6 +147,7 @@ add address=45.8.160.0/22 list=IRAN
 add address=45.9.144.0/22 list=IRAN
 add address=45.9.252.0/22 list=IRAN
 add address=45.11.184.0/22 list=IRAN
+add address=45.13.77.0/24 list=IRAN
 add address=45.15.200.0/22 list=IRAN
 add address=45.15.248.0/22 list=IRAN
 add address=45.80.84.0/24 list=IRAN
