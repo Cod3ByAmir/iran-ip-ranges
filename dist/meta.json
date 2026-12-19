@@ -1,6 +1,6 @@
 {
-  "build_time": "2026-12-18T10:10:35+00:00",
-  "tag": "v2026.12.18",
+  "build_time": "2026-12-19T09:43:55+00:00",
+  "tag": "v2026.12.19",
   "changed": false,
   "sources": {
     "ripestat-country": {
@@ -120,7 +120,7 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 863 ASNs",
       "error": "",
-      "prefixes": 9538,
+      "prefixes": 9529,
       "dropped_by_normalize": 0
     }
   },
