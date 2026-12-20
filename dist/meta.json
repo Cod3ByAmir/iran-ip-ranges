@@ -1,7 +1,7 @@
 {
-  "build_time": "2026-12-19T09:43:55+00:00",
-  "tag": "v2026.12.19",
-  "changed": false,
+  "build_time": "2026-12-20T09:49:38+00:00",
+  "tag": "v2026.12.20",
+  "changed": true,
   "sources": {
     "ripestat-country": {
       "tier": "A",
@@ -48,7 +48,7 @@
       "fresh": true,
       "url": "https://www.iwik.org/ipcountry/IR.cidr",
       "error": "",
-      "prefixes": 2031,
+      "prefixes": 2034,
       "dropped_by_normalize": 0
     },
     "firehol-geolite2": {
@@ -120,7 +120,7 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 863 ASNs",
       "error": "",
-      "prefixes": 9529,
+      "prefixes": 9544,
       "dropped_by_normalize": 0
     }
   },
@@ -130,8 +130,8 @@
   },
   "output": {
     "ipv4": {
-      "prefixes": 2008,
-      "addresses": 11085530
+      "prefixes": 2009,
+      "addresses": 11085532
     },
     "ipv6": {
       "prefixes": 790,
