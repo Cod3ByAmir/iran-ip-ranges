@@ -76,6 +76,9 @@ add address=2600:70ff:a88b::/48 list=IRAN
 add address=2600:70ff:d0b6::/48 list=IRAN
 add address=2602:814:fdac::/46 list=IRAN
 add address=2602:f3f0:1f5::/48 list=IRAN
+add address=2605:59c7:a000:331::/64 list=IRAN
+add address=2605:59c7:a000:675::/64 list=IRAN
+add address=2605:59c7:a000:748::/64 list=IRAN
 add address=2606:54c0:4130::/44 list=IRAN
 add address=2606:54c0:4140::/45 list=IRAN
 add address=2606:54c1:1:5d::/64 list=IRAN

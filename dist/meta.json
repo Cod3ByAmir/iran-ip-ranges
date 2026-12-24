@@ -1,7 +1,7 @@
 {
-  "build_time": "2026-12-23T11:04:47+00:00",
-  "tag": "v2026.12.23",
-  "changed": false,
+  "build_time": "2026-12-24T11:10:51+00:00",
+  "tag": "v2026.12.24",
+  "changed": true,
   "sources": {
     "ripestat-country": {
       "tier": "A",
@@ -16,7 +16,7 @@
       "fresh": true,
       "url": "https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ir/ipv4-aggregated.txt",
       "error": "",
-      "prefixes": 1752,
+      "prefixes": 1751,
       "dropped_by_normalize": 0
     },
     "ipverse-rir-ipv6": {
@@ -80,7 +80,7 @@
       "fresh": true,
       "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/text/ir.txt",
       "error": "",
-      "prefixes": 2714,
+      "prefixes": 2720,
       "dropped_by_normalize": 0
     },
     "arastu": {
@@ -120,7 +120,7 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 863 ASNs",
       "error": "",
-      "prefixes": 9497,
+      "prefixes": 9493,
       "dropped_by_normalize": 0
     }
   },
@@ -134,8 +134,8 @@
       "addresses": 11085532
     },
     "ipv6": {
-      "prefixes": 790,
-      "addresses": 333684506015114949216385758134272
+      "prefixes": 793,
+      "addresses": 333684506015170289448606886789120
     }
   }
 }
