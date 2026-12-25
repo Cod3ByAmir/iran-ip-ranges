@@ -1,6 +1,6 @@
 {
-  "build_time": "2026-12-24T11:10:51+00:00",
-  "tag": "v2026.12.24",
+  "build_time": "2026-12-25T11:12:44+00:00",
+  "tag": "v2026.12.25",
   "changed": true,
   "sources": {
     "ripestat-country": {
@@ -8,7 +8,7 @@
       "fresh": true,
       "url": "https://stat.ripe.net/data/country-resource-list/data.json?resource=IR&v4_format=prefix&sourceapp=iran-ip-ranges-github",
       "error": "",
-      "prefixes": 2557,
+      "prefixes": 2556,
       "dropped_by_normalize": 0
     },
     "ipverse-rir-ipv4": {
@@ -32,7 +32,7 @@
       "fresh": true,
       "url": "https://www.ipdeny.com/ipblocks/data/countries/ir.zone",
       "error": "",
-      "prefixes": 1972,
+      "prefixes": 1977,
       "dropped_by_normalize": 0
     },
     "ipdeny-ipv6": {
@@ -40,7 +40,7 @@
       "fresh": true,
       "url": "https://www.ipdeny.com/ipv6/ipaddresses/aggregated/ir-aggregated.zone",
       "error": "",
-      "prefixes": 574,
+      "prefixes": 578,
       "dropped_by_normalize": 0
     },
     "iwik-geolite2": {
@@ -120,7 +120,7 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 863 ASNs",
       "error": "",
-      "prefixes": 9493,
+      "prefixes": 9483,
       "dropped_by_normalize": 0
     }
   },
@@ -134,8 +134,8 @@
       "addresses": 11085532
     },
     "ipv6": {
-      "prefixes": 793,
-      "addresses": 333684506015170289448606886789120
+      "prefixes": 792,
+      "addresses": 332416857832793699276368532996096
     }
   }
 }

@@ -266,7 +266,7 @@ add address=2a05:1340::/29 list=IRAN
 add address=2a05:1440::/29 list=IRAN
 add address=2a05:1a00::/26 list=IRAN
 add address=2a05:2580::/29 list=IRAN
-add address=2a05:2d80::/29 list=IRAN
+add address=2a05:2d80::/47 list=IRAN
 add address=2a05:3100::/29 list=IRAN
 add address=2a05:3800::/29 list=IRAN
 add address=2a05:3a80::/48 list=IRAN
@@ -699,7 +699,6 @@ add address=2a13:9600::/29 list=IRAN
 add address=2a13:9a00::/29 list=IRAN
 add address=2a13:9dc0::/29 list=IRAN
 add address=2a13:9e40::/29 list=IRAN
-add address=2a13:a340::/29 list=IRAN
 add address=2a13:a5c3:d43c::/46 list=IRAN
 add address=2a13:a5c3:d65c::/46 list=IRAN
 add address=2a13:a5c7:151a::/48 list=IRAN
