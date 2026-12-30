@@ -1,6 +1,6 @@
-# Iran IP ranges v2026.12.29
+# Iran IP ranges v2026.12.30
 
-Built 2026-12-29T11:48:42+00:00.
+Built 2026-12-30T11:27:15+00:00.
 
 | Family | Prefixes | Addresses |
 |---|---|---|
@@ -14,7 +14,7 @@ Built 2026-12-29T11:48:42+00:00.
 | ipverse-rir-ipv6 | A | yes | 578 |
 | ipdeny-ipv4 | A | yes | 1977 |
 | ipdeny-ipv6 | A | yes | 578 |
-| iwik-geolite2 | B | yes | 2034 |
+| iwik-geolite2 | B | yes | 2029 |
 | firehol-geolite2 | B | yes | 1874 |
 | firehol-ip2location | B | yes | 1908 |
 | dbip-country-lite | B | yes | 3127 |
@@ -22,7 +22,7 @@ Built 2026-12-29T11:48:42+00:00.
 | arastu | D | yes | 1525 |
 | ramtiiin | D | yes | 1387 |
 | arvancloud | D | yes | 14 |
-| farshidmousavii | D | yes | 1814 |
-| ripestat-announced | C | yes | 9425 |
+| farshidmousavii | D | yes | 1813 |
+| ripestat-announced | C | yes | 9426 |
 
-Tier D cleaning: 2109 prefixes accepted, 319 rejection records (see rejected-ipv4.txt / rejected-ipv6.txt).
+Tier D cleaning: 2108 prefixes accepted, 319 rejection records (see rejected-ipv4.txt / rejected-ipv6.txt).

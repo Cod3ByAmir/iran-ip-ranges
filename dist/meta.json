@@ -1,6 +1,6 @@
 {
-  "build_time": "2026-12-29T11:48:42+00:00",
-  "tag": "v2026.12.29",
+  "build_time": "2026-12-30T11:27:15+00:00",
+  "tag": "v2026.12.30",
   "changed": false,
   "sources": {
     "ripestat-country": {
@@ -48,7 +48,7 @@
       "fresh": true,
       "url": "https://www.iwik.org/ipcountry/IR.cidr",
       "error": "",
-      "prefixes": 2034,
+      "prefixes": 2029,
       "dropped_by_normalize": 0
     },
     "firehol-geolite2": {
@@ -112,20 +112,20 @@
       "fresh": true,
       "url": "https://raw.githubusercontent.com/farshidmousavii/iran-ip-ranges/main/dist/raw/ipv4.txt",
       "error": "",
-      "prefixes": 1814,
+      "prefixes": 1813,
       "dropped_by_normalize": 0
     },
     "ripestat-announced": {
       "tier": "C",
       "fresh": true,
-      "url": "RIPEstat announced-prefixes for 862 ASNs",
+      "url": "RIPEstat announced-prefixes for 863 ASNs",
       "error": "",
-      "prefixes": 9425,
+      "prefixes": 9426,
       "dropped_by_normalize": 0
     }
   },
   "tier_d": {
-    "accepted_prefixes": 2109,
+    "accepted_prefixes": 2108,
     "rejected_records": 319
   },
   "output": {
