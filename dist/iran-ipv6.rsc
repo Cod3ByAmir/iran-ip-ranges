@@ -73,6 +73,7 @@ add address=2401:eec0::/32 list=IRAN
 add address=2402:8740::/32 list=IRAN
 add address=2600:70ff:a6de::/48 list=IRAN
 add address=2600:70ff:a88b::/48 list=IRAN
+add address=2600:70ff:d080::/48 list=IRAN
 add address=2600:70ff:d0b6::/48 list=IRAN
 add address=2602:814:fdac::/46 list=IRAN
 add address=2602:f3f0:1f5::/48 list=IRAN
@@ -208,10 +209,9 @@ add address=2a04:1080::/29 list=IRAN
 add address=2a04:1380::/29 list=IRAN
 add address=2a04:1400::/29 list=IRAN
 add address=2a04:1900::/29 list=IRAN
+add address=2a04:1d42:6100::/40 list=IRAN
 add address=2a04:1d43:6100::/40 list=IRAN
 add address=2a04:1d44:6100::/40 list=IRAN
-add address=2a04:1d46:6100::/40 list=IRAN
-add address=2a04:1d47:6100::/40 list=IRAN
 add address=2a04:2680::/29 list=IRAN
 add address=2a04:2d40::/29 list=IRAN
 add address=2a04:2d80::/29 list=IRAN
@@ -266,7 +266,7 @@ add address=2a05:1340::/29 list=IRAN
 add address=2a05:1440::/29 list=IRAN
 add address=2a05:1a00::/26 list=IRAN
 add address=2a05:2580::/29 list=IRAN
-add address=2a05:2d80::/47 list=IRAN
+add address=2a05:2d80:1::/48 list=IRAN
 add address=2a05:3100::/29 list=IRAN
 add address=2a05:3800::/29 list=IRAN
 add address=2a05:3a80::/48 list=IRAN
@@ -329,6 +329,7 @@ add address=2a06:7cc0::/29 list=IRAN
 add address=2a06:8700::/29 list=IRAN
 add address=2a06:8d00::/29 list=IRAN
 add address=2a06:9700::/29 list=IRAN
+add address=2a06:9801:34fc::/48 list=IRAN
 add address=2a06:9a00::/29 list=IRAN
 add address=2a06:9b40::/29 list=IRAN
 add address=2a06:9d80::/29 list=IRAN
@@ -629,6 +630,7 @@ add address=2a10:f500::/29 list=IRAN
 add address=2a10:f980::/29 list=IRAN
 add address=2a10:fa80:1a::/48 list=IRAN
 add address=2a10:fa81:186b::/48 list=IRAN
+add address=2a10:fa81:317a::/48 list=IRAN
 add address=2a10:fe00::/32 list=IRAN
 add address=2a11:900::/29 list=IRAN
 add address=2a11:19c0::/32 list=IRAN
@@ -645,7 +647,6 @@ add address=2a11:bac0::/29 list=IRAN
 add address=2a11:cdc0::/29 list=IRAN
 add address=2a11:d4c0::/29 list=IRAN
 add address=2a11:e040::/29 list=IRAN
-add address=2a11:f144:a000::/36 list=IRAN
 add address=2a11:f6c0::/29 list=IRAN
 add address=2a11:fe40::/29 list=IRAN
 add address=2a12:2500::/29 list=IRAN

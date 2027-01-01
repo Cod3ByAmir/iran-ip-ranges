@@ -1,7 +1,7 @@
 {
-  "build_time": "2026-12-31T11:43:37+00:00",
-  "tag": "v2026.12.31",
-  "changed": false,
+  "build_time": "2027-01-01T11:57:58+00:00",
+  "tag": "v2027.01.01",
+  "changed": true,
   "sources": {
     "ripestat-country": {
       "tier": "A",
@@ -70,9 +70,9 @@
     "dbip-country-lite": {
       "tier": "B",
       "fresh": true,
-      "url": "https://download.db-ip.com/free/dbip-country-lite-2026-12.csv.gz",
+      "url": "https://download.db-ip.com/free/dbip-country-lite-2027-01.csv.gz",
       "error": "",
-      "prefixes": 3127,
+      "prefixes": 3120,
       "dropped_by_normalize": 0
     },
     "loyalsoldier-geoip": {
@@ -120,22 +120,22 @@
       "fresh": true,
       "url": "RIPEstat announced-prefixes for 863 ASNs",
       "error": "",
-      "prefixes": 9423,
+      "prefixes": 9419,
       "dropped_by_normalize": 0
     }
   },
   "tier_d": {
-    "accepted_prefixes": 2108,
-    "rejected_records": 319
+    "accepted_prefixes": 2105,
+    "rejected_records": 322
   },
   "output": {
     "ipv4": {
-      "prefixes": 2009,
-      "addresses": 11085532
+      "prefixes": 1995,
+      "addresses": 11083933
     },
     "ipv6": {
-      "prefixes": 792,
-      "addresses": 332416857832793699276368532996096
+      "prefixes": 793,
+      "addresses": 332411599005478375639458561130496
     }
   }
 }
